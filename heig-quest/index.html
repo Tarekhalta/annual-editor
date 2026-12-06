@@ -118,6 +118,18 @@ h1,h2,h3{font-family:var(--f-d);font-weight:800;line-height:1.02;margin:0;text-w
 .pop{animation:pop .35s ease}
 @keyframes pop{0%{transform:scale(.96)}60%{transform:scale(1.02)}100%{transform:scale(1)}}
 @media (prefers-reduced-motion:reduce){.pop{animation:none}.opt,.sb{transition:none}}
+.nm{display:flex;flex-direction:column;gap:6px;margin-top:18px;font-weight:800;font-family:var(--f-d);font-size:16px;max-width:360px}
+.nm input{font:inherit;font-family:var(--f-b);font-weight:700;font-size:17px;border:2.5px solid var(--ink);border-radius:12px;padding:10px 12px;background:#fff;color:var(--ink)}
+.badge small{font-family:var(--f-d);font-weight:800;font-size:15px;max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lbwrap{margin-top:26px;border-top:2.5px dashed var(--ink);padding-top:18px}
+.lb{list-style:none;padding:0;margin:14px 0 8px;display:grid;gap:8px}
+.lb li{display:grid;grid-template-columns:34px minmax(0,1fr) auto;grid-template-areas:"i b e" "i s e";column-gap:12px;align-items:center;border:2.5px solid var(--ink);border-radius:14px;padding:8px 12px}
+.lb li.me{background:#FFF1C4;box-shadow:0 0 0 3px var(--yellow) inset}
+.lb i{grid-area:i;font-style:normal;width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-family:var(--f-d);font-weight:800;padding-top:2px}
+.lb li:nth-child(-n+3) i{background:var(--orange)}
+.lb b{grid-area:b;font-family:var(--f-d);font-size:19px;line-height:1.1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lb span{grid-area:s;font-size:13px;font-weight:700;color:var(--mut)}
+.lb em{grid-area:e;font-style:normal;font-family:var(--f-d);font-weight:800;font-size:17px;white-space:nowrap}
 footer{margin-top:22px;font-size:12.5px;color:var(--mut)}
 .brand .logo{background:#fff;padding:2px;transform:rotate(-6deg)}
 .brand .logo img{width:100%;height:100%;object-fit:contain}
@@ -176,14 +188,16 @@ const LEVELS=[
  {t:"Milestone Builder",s:"What gets us there?",i:7,c:"#FFC23C"},
  {t:"Year 4 Timeline",s:"Put it in order",i:8,c:"#4C8DFF"}];
 
-/* Level 1: basics */
+/* Level 1: basics. Every option is a real HEIG term or a close variant, written to similar length, so the longest answer is no longer the giveaway. */
 const QUIZ=[
- {q:"Which three sectors does HEIG focus on?",o:["Agri-Food Security, Medical Manufacturing, Digital Growth and Security","Tourism, Energy and Water","Banking, Retail and Logistics"],a:0,w:"These three sectors sit at the center of Jordan's Economic Modernization Vision."},
- {q:"IR1 is about...",o:["Stronger universities: improving how universities teach, serve students and run research","Signing grants with companies","Writing national laws"],a:0,w:"IR1 is 'Improved performance of core functions by HEIs'. IR2 is about collaboration with industry, youth and government."},
- {q:"Who runs each cluster locally so it lasts beyond HEIG?",o:["A Cluster Lead Organization, such as GreenTech for Agri-Food","Virginia Tech","The Ministry of Education"],a:0,w:"Cluster Lead Organizations take over convening, so the clusters keep going after HEIG."},
- {q:"What is the PIF?",o:["The Partnership Incubator Fund: grants for university and company partnerships where companies co-invest","A student loan fund","A fund for building new campuses"],a:0,w:"Year 4 manages a portfolio of 16 PIF partnerships across the three sectors."},
- {q:"Which of these is an impact indicator that DOS judges HEIG on?",o:["A.P.2: people employed through university and private sector support","Number of meetings held","Number of emails sent to partners"],a:0,w:"A.P.2 targets 1,121 people employed by the end of the project."},
- {q:"Who is HEIG's main government partner for policy work?",o:["AQAC, the Accreditation and Quality Assurance Commission","The Central Bank","The Ministry of Tourism"],a:0,w:"The PolicyLab works with AQAC on micro-credentials and responsible AI in higher education."}
+ {q:"Which three sectors does HEIG focus on?",o:["Agri-Food Security, Medical Manufacturing, Digital Growth and Security","Agri-Food Security, Renewable Energy, Digital Growth and Security","Water Security, Medical Manufacturing, Digital Growth and Security","Agri-Food Security, Medical Manufacturing, Tourism and Creative Industries"],a:0,w:"These three sectors sit at the center of Jordan's Economic Modernization Vision."},
+ {q:"What is IR1 about?",o:["Improved performance of core functions by higher education institutions","Increased collaboration between universities, industry, youth and government","A stronger policy environment for higher education reform in Jordan","More private investment flowing into university research and labs"],a:0,w:"IR1 is 'Improved performance of core functions by HEIs'. Collaboration, investment and policy all sit under IR2."},
+ {q:"Who runs each cluster locally so it lasts beyond HEIG?",o:["A Cluster Lead Organization from that sector, such as GreenTech","Virginia Tech, as HEIG's U.S. university partner on the activity","AQAC, as the national accreditation and quality regulator","The industry liaison office at each partner university"],a:0,w:"Cluster Lead Organizations take over convening, so the clusters keep going after HEIG."},
+ {q:"What is the PIF?",o:["Grants for university and company partnerships, with companies co-investing","Grants for faculty research projects, with universities matching the funds","Seed funding for graduate startups incubated on university campuses","A fund that pays employers to host interns from partner universities"],a:0,w:"The Partnership Incubator Fund backs university and industry partnerships where the company puts in its own cost share."},
+ {q:"Which of these is one of the top-level impact (A.P.) indicators DOS judges HEIG on?",o:["People employed through university and private-sector support","Faculty and staff trained in new teaching and research methods","Companies engaged with partner universities through the clusters","Peer-to-peer networks set up between Jordanian universities"],a:0,w:"A.P.2, people employed, targets 1,121 by the end of the project. The others are lower-level indicators (1.3.3, 2.1.1 and 1.1.1)."},
+ {q:"What is the end-of-project target for A.P.2, people employed?",o:["1,121","1,211","912","1,500"],a:0,w:"A.P.2 targets 1,121 people employed through university and private-sector support."},
+ {q:"How many PIF partnerships does Year 4 manage?",o:["16","12","9","21"],a:0,w:"Year 4 manages a portfolio of 16 PIF partnerships across the three sectors."},
+ {q:"Which body owns the national policy instruments the PolicyLab is building on micro-credentials and AI?",o:["AQAC, the Accreditation and Quality Assurance Commission","HCST, the Higher Council for Science and Technology","MoHESR, the Ministry of Higher Education and Scientific Research","MoDEE, the Ministry of Digital Economy and Entrepreneurship"],a:0,w:"HEIG works with all four, but AQAC owns the micro-credentials and responsible-AI instruments. The PolicyLab is a technical and convening partner."}
 ];
 
 /* Level 2: message match */
@@ -199,32 +213,32 @@ const MATCH=[
  {m:9,a:"YU and GJU staff join Study Tour 2 to U.S. universities and companies in May 2027.",w:"American expertise and institutional models is Message 9."}
 ];
 
-/* Level 3: milestone builder (from AWP milestones and Gantt) */
+/* Level 3: milestone builder (from AWP milestones and Gantt). Wrong picks are real Year 4 activities from other milestones, written to the same length and style. */
 const MS=[
  {t:"PIAPs co-developed for TTU and AABU",when:"December 2026",ir:1,ref:"1.2",
-  good:["Finalize the HEICAT assessment reports and share them with both universities","Run PIAP development events with the Catalyst university and the industry partner","Sign MoUs with TTU and AABU"],
-  bad:["Launch the Medical Manufacturing digital hub","Enroll faculty in the Babson leadership certificate","Issue the APS call for proposals"],
-  ind:{q:"Which indicator does this milestone move?",o:["1.2.1 Universities receiving capacity support","2.3.2 Growth in new investment at universities","A.P.4 Innovations taken up"],a:0}},
+  good:["Finalize the HEICAT assessment reports and share them with both universities","Run PIAP development events with the Catalyst university and the industry partner","Sign MoUs with TTU and AABU to formalize the partnership"],
+  bad:["Assess commercialization and IP policies at both universities","Enroll TTU and AABU faculty in the Babson leadership certificate","Issue the APS call for proposals to university and industry teams"],
+  ind:{q:"Which indicator does this milestone move?",o:["1.2.1 Universities receiving capacity support","1.1.1 Peer-to-peer networks made","2.4.1 Collaborations sustained","1.3.3 Faculty and staff trained"],a:0}},
  {t:"Jordanian Universities Network annual action plan ready",when:"October 2026",ir:1,ref:"1.1",
   good:["Confirm session themes from the launch event and consultations","Engage learning partners to co-develop session content"],
-  bad:["Procure equipment for the YU bioinformatics lab","Write SOPs for the Agri-Food cluster","Assess commercialization policies at JUST"],
-  ind:{q:"Which indicator does the network count toward?",o:["1.1.1 Peer-to-peer networks made","A.P.5 Private investment leveraged","2.5.1 Policy reforms"],a:0}},
+  bad:["Map each university's graduate tracking system against good practice","Draft network SOPs with the Agri-Food Cluster Lead Organization","Select university staff for Study Tour 2 to the United States"],
+  ind:{q:"Which indicator does the network count toward?",o:["1.1.1 Peer-to-peer networks made","2.2.1 Actors contributing to clusters","1.2.1 Universities receiving support","2.5.1 Policy reforms"],a:0}},
  {t:"PIF partnerships deliver verified private co-investment",when:"Through September 2027",ir:2,ref:"2.3",
   good:["Complete due diligence and formalize the awards","Orient awardees on compliance, cost-share and reporting","Verify cost-share against approved commitments with MEL"],
-  bad:["Develop the GJU AI introductory course","Write the Study Tour 1 report","Run a peer network session"],
-  ind:{q:"Which impact indicator does verified cost-share feed?",o:["A.P.5 Private investment leveraged","1.3.2 Learners reached","1.1.1 Peer-to-peer networks"],a:0}},
+  bad:["Run cluster brokerage sessions to match companies with labs","Draft financing models for each cluster's sustainability","Report partnership stories to DOS in the quarterly report"],
+  ind:{q:"Which impact indicator does verified cost-share feed?",o:["A.P.5 Private investment leveraged","2.3.2 New investment at universities","2.1.1 Companies engaged","A.P.4 Innovations taken up"],a:0}},
  {t:"Each cluster has a documented sustainability pathway",when:"September 2027",ir:2,ref:"2.2",
   good:["Review the cluster's value proposition with the CLO and members","Draft resource requirements and financing models","Validate responsibilities and next-year priorities"],
-  bad:["Match mentors with students","Run the HEICAT assessment","Hand over the UJ Smart Agriculture Lab"],
-  ind:{q:"Which indicator shows clusters and partnerships actually last?",o:["2.4.1 Collaborations sustained after one academic year","1.3.3 Faculty and staff trained","A.P.1 Employability pathways"],a:0}},
+  bad:["Verify member cost-share against approved commitments","Run a PIF solicitation open to cluster member companies","Launch the sector digital hub and upload cluster resources"],
+  ind:{q:"Which indicator shows clusters and partnerships actually last?",o:["2.4.1 Collaborations sustained after one academic year","2.2.1 Actors contributing to clusters","2.1.1 Companies engaged with universities","A.P.5 Private investment leveraged"],a:0}},
  {t:"Students move into work through micro-internships",when:"Pilot from Q1, playbook by Q4",ir:1,ref:"1.3.A.1",
   good:["Design the micro-internship model with Virginia Tech","Match students with private-sector employers","Follow up graduates through the strengthened graduate tracking systems"],
-  bad:["Hold a PolicyLab meeting on micro-credentials","Upload resources to a digital hub","Select faculty for the Babson program"],
-  ind:{q:"Which impact indicator proves this worked?",o:["A.P.2 People employed","2.1.1 Companies engaged","1.2.1 Universities supported"],a:0}},
+  bad:["Match students with mentors through the BPWA mentorship program","Hold a PolicyLab session on recognizing micro-credentials","Deliver the Employment Readiness Course to final-year students"],
+  ind:{q:"Which impact indicator proves this worked?",o:["A.P.2 People employed","1.3.2 Learners reached","A.P.1 Employability pathways","2.1.1 Companies engaged"],a:0}},
  {t:"Micro-Credentials and Recognition Pathways package in use with AQAC",when:"September 2027",ir:2,ref:"2.5",
   good:["Hold regular PolicyLab meetings with AQAC","Clarify implementation roles and sequencing for universities","Orient universities and support early implementation"],
-  bad:["Run a cluster brokerage session","Prepare Study Tour 2","Procure lab equipment for GJU"],
-  ind:{q:"Which indicator counts this?",o:["2.5.1 Education system strengthened through policy reform","2.2.1 Actors contributing to clusters","1.3.2 Learners reached"],a:0}}
+  bad:["Draft AI Policy Instructions and Steering Committee ToRs","Design micro-credential courses with the Agri-Food cluster","Share the framework with HCST for the research fund update"],
+  ind:{q:"Which indicator counts this?",o:["2.5.1 Education system strengthened through policy reform","1.2.1 Universities receiving capacity support","1.3.2 Learners reached through new programs","2.4.1 Collaborations sustained"],a:0}}
 ];
 
 /* Level 4: timeline */
@@ -239,12 +253,39 @@ const TL=[
 
 const MAX=[QUIZ.length*100,MATCH.length*100,MS.length*300,TL.length*100];
 let st={lv:-1,i:0,score:0,ls:[0,0,0,0],done:[false,false,false,false]};
-let best=store.get("heigQuest.best",0);
+/* Team leaderboard. Paste the Google Apps Script web app URL here (see leaderboard-apps-script.gs) to share scores across devices.
+   Left empty, scores are kept on this device only. */
+const SCORES_URL="";
+let player=store.get("heigQuest.name","");
+const bestFor=n=>{const m=store.get("heigQuest.bests",{});return m[(n||"").toLowerCase()]||0};
+let best=bestFor(player);
+const localBoard=()=>store.get("heigQuest.board",[]);
+function topOf(rows){const m={};rows.forEach(r=>{const k=String(r.name).trim().toLowerCase();if(!m[k]||+r.score>+m[k].score)m[k]=r});return Object.values(m).sort((a,b)=>b.score-a.score||String(a.date).localeCompare(String(b.date))).slice(0,15)}
+async function saveScore(rec){
+  const b=localBoard();b.push(rec);store.set("heigQuest.board",b.slice(-300));
+  const m=store.get("heigQuest.bests",{});const k=rec.name.toLowerCase();if(!m[k]||rec.score>m[k])m[k]=rec.score;store.set("heigQuest.bests",m);
+  if(!SCORES_URL)return false;
+  try{await fetch(SCORES_URL,{method:"POST",body:JSON.stringify(rec)});return true}catch(e){return false}
+}
+async function loadBoard(){
+  if(SCORES_URL){try{const r=await fetch(SCORES_URL+(SCORES_URL.includes("?")?"&":"?")+"t="+Date.now());const j=await r.json();if(Array.isArray(j.rows))return{rows:topOf(j.rows),team:true}}catch(e){}}
+  return{rows:topOf(localBoard()),team:false};
+}
+function boardHTML(res,me){
+  if(!res.rows.length)return `<p class="lead">No scores yet. Be the first on the board.</p>`;
+  return `<ol class="lb">${res.rows.map((r,k)=>`<li class="${me&&String(r.name).toLowerCase()===me.toLowerCase()?"me":""}"><i>${k+1}</i><b>${esc(r.name)}</b><span>${esc(r.rank||"")}</span><em>${r.score} pts · ${r.pct}%</em></li>`).join("")}</ol>
+  <p class="hint">${res.team?"Team board: best score per player, shared across all devices.":"Scores on this device only. Connect the team board to collect everyone's results in one place."}</p>`;
+}
+async function showBoard(back){
+  board(`<span class="eyebrow">Leaderboard</span><div class="q">Top HEIG questers</div><div id="lbx"><p class="lead">Loading scores…</p></div><div class="row"><button class="btn alt" id="bk">Back</button></div>`);
+  $("bk").onclick=back;
+  const res=await loadBoard(); if($("lbx"))$("lbx").innerHTML=boardHTML(res,player);
+}
 const icon=(n)=>ICON[n]||"";
 
 function drawTop(){
   $("logo").innerHTML=stk(5);
-  $("sc").textContent=st.score; $("best").textContent="Best "+best;
+  $("sc").textContent=st.score; $("best").textContent=(player?player+" · ":"")+"Best "+best;
   $("path").innerHTML=LEVELS.map((L,k)=>{
     const p=st.done[k]?Math.round(st.ls[k]/MAX[k]*100):0;
     const s=st.done[k]?"★".repeat(p>=90?3:p>=60?2:1):"";
@@ -265,9 +306,14 @@ function intro(){
     <h2>How well do you know HEIG?</h2>
     <p>Four quick levels. Learn what HEIG is, which key message each activity tells, what it takes to hit our Year 4 milestones, and when they happen. About 10 minutes.</p>
     <div class="how">${LEVELS.map((L,k)=>`<div><i>${k+1}</i>${L.t}: ${L.s}</div>`).join("")}</div>
-    <div class="row"><button class="btn" id="go">Start the quest</button><span class="hint">No timer. Every answer explains itself.</span></div>
+    <label class="nm" for="pn">Your name<input id="pn" maxlength="30" autocomplete="name" placeholder="e.g. Tarek H." value="${esc(player)}"></label>
+    <div class="row"><button class="btn" id="go">Start the quest</button><button class="btn alt" id="lbb">Leaderboard</button><span class="hint" id="nmh">No timer. Every answer explains itself.</span></div>
   </div><div class="pile" aria-hidden="true">${pile}</div></div>`);
-  $("go").onclick=()=>startLevel(0);
+  const go=()=>{const n=$("pn").value.replace(/\s+/g," ").trim();
+    if(n.length<2){$("nmh").textContent="Enter your name first so your score lands on the board.";$("pn").focus();return}
+    player=n;store.set("heigQuest.name",n);best=bestFor(n);startLevel(0)};
+  $("go").onclick=go; $("pn").onkeydown=e=>{if(e.key==="Enter")go()};
+  $("lbb").onclick=()=>showBoard(intro);
 }
 function startLevel(k){st.lv=k;st.i=0;drawTop();[l1,l2,l3,l4][k]()}
 function nextBtn(label,fn){return `<div class="row"><button class="btn" id="nx">${label}</button></div>`}
@@ -331,7 +377,7 @@ function l3(){
     const I=M.ind, order=shuffle(I.o.map((t,k)=>({t,k})));
     $("fbx").innerHTML=`<div class="fb ${perfect?"ok":"no"}"><b>${perfect?"Perfect plan! +"+pts:right+" of "+need+" right. +"+pts}</b><p>The green ones are the activities the annual plan lines up for this milestone.</p></div>
       <div class="q" style="font-size:22px;margin-top:16px">Bonus: ${esc(I.q)}</div>
-      <div class="opts" id="io">${order.map((o,j)=>`<button class="opt" data-k="${o.k}"><span class="k">${"ABC"[j]}</span>${esc(o.t)}</button>`).join("")}</div><div id="fb2"></div>`;
+      <div class="opts" id="io">${order.map((o,j)=>`<button class="opt" data-k="${o.k}"><span class="k">${"ABCD"[j]}</span>${esc(o.t)}</button>`).join("")}</div><div id="fb2"></div>`;
     $("fbx").scrollIntoView({block:"nearest",behavior:"smooth"});
     document.querySelectorAll("#io .opt").forEach(b=>b.onclick=()=>{
       const ok=+b.dataset.k===I.a;
@@ -377,15 +423,22 @@ function levelDone(){
 function results(){
   const tot=MAX.reduce((a,b)=>a+b,0), p=Math.round(st.score/tot*100);
   const rank=p>=85?"HEIG Champion":p>=60?"HEIG Pro":"HEIG Explorer";
-  if(st.score>best){best=st.score;store.set("heigQuest.best",best)}
+  const rec={name:player||"Anonymous",score:st.score,pct:p,rank,l1:st.ls[0],l2:st.ls[1],l3:st.ls[2],l4:st.ls[3],date:new Date().toISOString()};
+  const pb=st.score>best; if(pb)best=st.score;
   st.lv=-1;drawTop();
   board(`<div class="hero"><div>
     <span class="eyebrow">Quest complete</span><h2>${rank}</h2>
-    <p>You scored <b>${st.score}</b> of ${tot} points (${p}%). ${p>=85?"You know how our work, messages, milestones and indicators fit together.":"Replay the levels where you lost points. Every answer explains the link."}</p>
+    <p><b>${esc(rec.name)}</b>, you scored <b>${st.score}</b> of ${tot} points (${p}%).${pb?" New personal best!":""} ${p>=85?"You know how our work, messages, milestones and indicators fit together.":"Replay the levels where you lost points. Every answer explains the link."}</p>
     <div class="res">${LEVELS.map((L,k)=>{const q=Math.round(st.ls[k]/MAX[k]*100);return `<div><b>${st.ls[k]}</b><span>${L.t}</span><div class="bar"><i style="width:${q}%"></i></div></div>`}).join("")}</div>
-    <div class="row"><button class="btn" id="again">Play again</button><span class="hint">Take a screenshot of your badge and share it with the team.</span></div>
-  </div><div><div class="badge"><b>${rank.replace("HEIG ","")}</b><span>${p}%</span></div></div></div>`);
+    <div class="row"><button class="btn" id="again">Play again</button><span class="hint" id="svh">Saving your score…</span></div>
+  </div><div><div class="badge"><small>${esc(rec.name)}</small><b>${rank.replace("HEIG ","")}</b><span>${p}%</span></div></div></div>
+  <div class="lbwrap"><span class="eyebrow">Leaderboard</span><div id="lbx"><p class="lead">Loading scores…</p></div></div>`);
   $("again").onclick=intro;
+  saveScore(rec).then(async sent=>{
+    if($("svh"))$("svh").textContent=SCORES_URL?(sent?"Score sent to the team board.":"Couldn't reach the team board; saved on this device."):"Score saved on this device.";
+    if(sent)await new Promise(r=>setTimeout(r,1200));
+    const res=await loadBoard(); if($("lbx"))$("lbx").innerHTML=boardHTML(res,rec.name);
+  });
 }
 intro();
 </script>
