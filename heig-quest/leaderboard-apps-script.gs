@@ -12,11 +12,12 @@
  * Every finished game adds one row to the "Scores" tab (name, total, %, rank, each level, date).
  * The game reads the rows back to show the best score per player.
  */
+const SHEET_ID = '1GR_YgNPris9e2yEeczMV9dAZp60LRg9CpqqfF3fhxDA'; // HEIG Quest Scores sheet
 const SHEET = 'Scores';
 const HEAD = ['date', 'name', 'score', 'pct', 'rank', 'l1_basics', 'l2_messages', 'l3_milestones', 'l4_timeline'];
 
 function sheet_() {
-  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const ss = SHEET_ID ? SpreadsheetApp.openById(SHEET_ID) : SpreadsheetApp.getActiveSpreadsheet();
   let sh = ss.getSheetByName(SHEET);
   if (!sh) {
     sh = ss.insertSheet(SHEET);
