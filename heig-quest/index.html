@@ -196,8 +196,11 @@ const QUIZ=[
  {q:"What is the PIF?",o:["Grants for university and company partnerships, with companies co-investing","Grants for faculty research projects, with universities matching the funds","Seed funding for graduate startups incubated on university campuses","A fund that pays employers to host interns from partner universities"],a:0,w:"The Partnership Incubator Fund backs university and industry partnerships where the company puts in its own cost share."},
  {q:"Which of these is one of the top-level impact (A.P.) indicators DOS judges HEIG on?",o:["People employed through university and private-sector support","Faculty and staff trained in new teaching and research methods","Companies engaged with partner universities through the clusters","Peer-to-peer networks set up between Jordanian universities"],a:0,w:"A.P.2, people employed, targets 1,121 by the end of the project. The others are lower-level indicators (1.3.3, 2.1.1 and 1.1.1)."},
  {q:"What is the end-of-project target for A.P.2, people employed?",o:["1,121","1,211","912","1,500"],a:0,w:"A.P.2 targets 1,121 people employed through university and private-sector support."},
- {q:"How many PIF partnerships does Year 4 manage?",o:["16","12","9","21"],a:0,w:"Year 4 manages a portfolio of 16 PIF partnerships across the three sectors."},
- {q:"Which body owns the national policy instruments the PolicyLab is building on micro-credentials and AI?",o:["AQAC, the Accreditation and Quality Assurance Commission","HCST, the Higher Council for Science and Technology","MoHESR, the Ministry of Higher Education and Scientific Research","MoDEE, the Ministry of Digital Economy and Entrepreneurship"],a:0,w:"HEIG works with all four, but AQAC owns the micro-credentials and responsible-AI instruments. The PolicyLab is a technical and convening partner."}
+ {q:"How many university–industry partnerships has the PIF built so far?",o:["15","12","9","21"],a:0,w:"15 PIF partnerships across 9 universities, backed by about $1.6 million in planned private cost-share. (9 is the number of universities, not partnerships.)"},
+ {q:"Which body owns the national policy instruments the PolicyLab is building on micro-credentials and AI?",o:["AQAC, the Accreditation and Quality Assurance Commission","HCST, the Higher Council for Science and Technology","MoHESR, the Ministry of Higher Education and Scientific Research","MoDEE, the Ministry of Digital Economy and Entrepreneurship"],a:0,w:"HEIG works with all four, but AQAC owns the micro-credentials and responsible-AI instruments. The PolicyLab is a technical and convening partner."},
+ {q:"In November 2026, AQAC approved Jordan's first national AI policy for higher education. Which one?",o:["The AI Literacy and Responsible AI Use policy","The National Micro-Credentials and RPL framework","The AI Readiness and Transformation Roadmap","The Responsible Data Protection guidelines"],a:0,w:"The AI Literacy policy now covers all Jordanian universities. It is 1 of the 2 policy reforms HEIG counts under indicator 2.5.1. The Micro-Credentials and RPL framework is the second and is still in progress."},
+ {q:"How many learners has HEIG reached so far under indicator 1.3.2?",o:["933","936","3,700","771"],a:0,w:"933 learners reached, as confirmed by the team in November 2026. 3,700 is the end-of-project target."},
+ {q:"How many universities took part in the Jordanian Universities Network launch in September 2026?",o:["24","6","39","4"],a:0,w:"24 universities and 60+ participants joined the launch. 39 is the number of universities in Jordan; 6 is the number HEIG supports directly."}
 ];
 
 /* Level 2: message match */
@@ -208,7 +211,7 @@ const MATCH=[
  {m:4,a:"Each cluster drafts a sustainability pathway so it keeps running after HEIG ends.",w:"Clusters that outlast HEIG is Message 4."},
  {m:5,a:"Companies commit cost-share to new PIF partnerships, with about $1.6 million planned.",w:"Private money invested alongside universities is Message 5."},
  {m:6,a:"GJU completes an AI Readiness Assessment and an AI Transformation Roadmap.",w:"A stronger university, ready for responsible AI, is Message 6."},
- {m:7,a:"AQAC and HEIG roll out the National Guidelines for Micro-Credentials and Recognition Pathways.",w:"National policy that makes change last is Message 7."},
+ {m:7,a:"AQAC approves the AI Literacy policy, Jordan's first national AI policy covering every university.",w:"National policy that makes change last is Message 7. The PolicyLab supported it; AQAC owns it."},
  {m:8,a:"Five Jordanian Universities Network sessions share what works on graduate employability.",w:"Good practice spreading across universities is Message 8."},
  {m:9,a:"YU and GJU staff join Study Tour 2 to U.S. universities and companies in May 2027.",w:"American expertise and institutional models is Message 9."}
 ];
@@ -226,7 +229,7 @@ const MS=[
  {t:"PIF partnerships deliver verified private co-investment",when:"Through September 2027",ir:2,ref:"2.3",
   good:["Complete due diligence and formalize the awards","Orient awardees on compliance, cost-share and reporting","Verify cost-share against approved commitments with MEL"],
   bad:["Run cluster brokerage sessions to match companies with labs","Draft financing models for each cluster's sustainability","Report partnership stories to DOS in the quarterly report"],
-  ind:{q:"Which impact indicator does verified cost-share feed?",o:["A.P.5 Private investment leveraged","2.3.2 New investment at universities","2.1.1 Companies engaged","A.P.4 Innovations taken up"],a:0}},
+  ind:{q:"Which impact indicator does verified cost-share feed?",o:["A.P.5 Private investment leveraged","2.3.2 New investment at universities","2.1.1 Companies engaged","A.P.4 Innovations taken up"],a:0,note:"A.P.5 counts private money actually leveraged, so cost-share must be verified before it is reported."}},
  {t:"Each cluster has a documented sustainability pathway",when:"September 2027",ir:2,ref:"2.2",
   good:["Review the cluster's value proposition with the CLO and members","Draft resource requirements and financing models","Validate responsibilities and next-year priorities"],
   bad:["Verify member cost-share against approved commitments","Run a PIF solicitation open to cluster member companies","Launch the sector digital hub and upload cluster resources"],
@@ -234,11 +237,11 @@ const MS=[
  {t:"Students move into work through micro-internships",when:"Pilot from Q1, playbook by Q4",ir:1,ref:"1.3.A.1",
   good:["Design the micro-internship model with Virginia Tech","Match students with private-sector employers","Follow up graduates through the strengthened graduate tracking systems"],
   bad:["Match students with mentors through the BPWA mentorship program","Hold a PolicyLab session on recognizing micro-credentials","Deliver the Employment Readiness Course to final-year students"],
-  ind:{q:"Which impact indicator proves this worked?",o:["A.P.2 People employed","1.3.2 Learners reached","A.P.1 Employability pathways","2.1.1 Companies engaged"],a:0}},
+  ind:{q:"Which impact indicator proves this worked?",o:["A.P.2 People employed","1.3.2 Learners reached","A.P.1 Employability pathways","2.1.1 Companies engaged"],a:0,note:"A.P.2 counts people in jobs (target 1,121 by end of project). Learners reached (1.3.2) only counts people trained."}},
  {t:"Micro-Credentials and Recognition Pathways package in use with AQAC",when:"September 2027",ir:2,ref:"2.5",
   good:["Hold regular PolicyLab meetings with AQAC","Clarify implementation roles and sequencing for universities","Orient universities and support early implementation"],
   bad:["Draft AI Policy Instructions and Steering Committee ToRs","Design micro-credential courses with the Agri-Food cluster","Share the framework with HCST for the research fund update"],
-  ind:{q:"Which indicator counts this?",o:["2.5.1 Education system strengthened through policy reform","1.2.1 Universities receiving capacity support","1.3.2 Learners reached through new programs","2.4.1 Collaborations sustained"],a:0}}
+  ind:{q:"Which indicator counts this?",o:["2.5.1 Education system strengthened through policy reform","1.2.1 Universities receiving capacity support","1.3.2 Learners reached through new programs","2.4.1 Collaborations sustained"],a:0,note:"2.5.1 stands at 1 of 2: the AI Literacy policy was approved in November 2026, and this package would be the second."}}
 ];
 
 /* Level 4: timeline */
@@ -304,7 +307,7 @@ function intro(){
   board(`<div class="hero"><div>
     <span class="eyebrow">Team challenge</span>
     <h2>How well do you know HEIG?</h2>
-    <p>Four quick levels. Learn what HEIG is, which key message each activity tells, what it takes to hit our Year 4 milestones, and when they happen. About 10 minutes.</p>
+    <p>Four quick levels. Learn what HEIG is, which key message each activity tells, what it takes to hit our Year 4 milestones, and when they happen. About 12 minutes.</p>
     <div class="how">${LEVELS.map((L,k)=>`<div><i>${k+1}</i>${L.t}: ${L.s}</div>`).join("")}</div>
     <label class="nm" for="pn">Your name<input id="pn" maxlength="30" autocomplete="name" placeholder="e.g. Tarek H." value="${esc(player)}"></label>
     <div class="row"><button class="btn" id="go">Start the quest</button><button class="btn alt" id="lbb">Leaderboard</button><span class="hint" id="nmh">No timer. Every answer explains itself.</span></div>
@@ -383,7 +386,7 @@ function l3(){
       const ok=+b.dataset.k===I.a;
       document.querySelectorAll("#io .opt").forEach(x=>{x.disabled=true;if(+x.dataset.k===I.a)x.classList.add("right")});
       if(!ok)b.classList.add("wrong"); if(ok)add(100);
-      $("fb2").innerHTML=`<div class="fb ${ok?"ok":"no"}"><b>${ok?"Right indicator! +100":"The answer is "+esc(I.o[I.a].split(" ")[0])}</b><p>Every milestone should name the indicator it moves before the work starts.</p></div>${nextBtn(st.i<MS.length-1?"Next milestone":"Finish level")}`;
+      $("fb2").innerHTML=`<div class="fb ${ok?"ok":"no"}"><b>${ok?"Right indicator! +100":"The answer is "+esc(I.o[I.a].split(" ")[0])}</b><p>${esc(I.note||"Every milestone should name the indicator it moves before the work starts.")}</p></div>${nextBtn(st.i<MS.length-1?"Next milestone":"Finish level")}`;
       $("nx").onclick=()=>{if(st.i<MS.length-1){st.i++;l3()}else levelDone()};
     });
   };
