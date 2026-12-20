@@ -198,7 +198,7 @@ const QUIZ=[
  {q:"What is the end-of-project target for A.P.2, people employed?",o:["1,121","1,211","912","1,500"],a:0,w:"A.P.2 targets 1,121 people employed through university and private-sector support."},
  {q:"How many university–industry partnerships has the PIF built so far?",o:["15","12","9","21"],a:0,w:"15 PIF partnerships across 9 universities, backed by about $1.6 million in planned private cost-share. (9 is the number of universities, not partnerships.)"},
  {q:"Which body owns the national policy instruments the PolicyLab is building on micro-credentials and AI?",o:["AQAC, the Accreditation and Quality Assurance Commission","HCST, the Higher Council for Science and Technology","MoHESR, the Ministry of Higher Education and Scientific Research","MoDEE, the Ministry of Digital Economy and Entrepreneurship"],a:0,w:"HEIG works with all four, but AQAC owns the micro-credentials and responsible-AI instruments. The PolicyLab is a technical and convening partner."},
- {q:"In November 2026, AQAC approved Jordan's first national AI policy for higher education. Which one?",o:["The AI Literacy and Responsible AI Use policy","The National Micro-Credentials and RPL framework","The AI Readiness and Transformation Roadmap","The Responsible Data Protection guidelines"],a:0,w:"The AI Literacy policy now covers all Jordanian universities. It is 1 of the 2 policy reforms HEIG counts under indicator 2.5.1. The Micro-Credentials and RPL framework is the second and is still in progress."},
+ {q:"In November 2026, AQAC approved Jordan's first national AI policy for higher education. Which one?",o:["The AI Literacy policy","The Micro-Credentials and RPL framework","The National Digital Skills strategy","The University AI Readiness roadmap"],a:0,w:"The AI Literacy policy now covers all Jordanian universities. It is 1 of the 2 policy reforms HEIG counts under indicator 2.5.1. The Micro-Credentials and RPL framework is the second and is still in progress."},
  {q:"How many learners has HEIG reached so far under indicator 1.3.2?",o:["933","936","3,700","771"],a:0,w:"933 learners reached, as confirmed by the team in November 2026. 3,700 is the end-of-project target."},
  {q:"How many universities took part in the Jordanian Universities Network launch in September 2026?",o:["24","6","39","4"],a:0,w:"24 universities and 60+ participants joined the launch. 39 is the number of universities in Jordan; 6 is the number HEIG supports directly."}
 ];
@@ -218,10 +218,6 @@ const MATCH=[
 
 /* Level 3: milestone builder (from AWP milestones and Gantt). Wrong picks are real Year 4 activities from other milestones, written to the same length and style. */
 const MS=[
- {t:"PIAPs co-developed for TTU and AABU",when:"December 2026",ir:1,ref:"1.2",
-  good:["Finalize the HEICAT assessment reports and share them with both universities","Run PIAP development events with the Catalyst university and the industry partner","Sign MoUs with TTU and AABU to formalize the partnership"],
-  bad:["Assess commercialization and IP policies at both universities","Enroll TTU and AABU faculty in the Babson leadership certificate","Issue the APS call for proposals to university and industry teams"],
-  ind:{q:"Which indicator does this milestone move?",o:["1.2.1 Universities receiving capacity support","1.1.1 Peer-to-peer networks made","2.4.1 Collaborations sustained","1.3.3 Faculty and staff trained"],a:0}},
  {t:"Jordanian Universities Network annual action plan ready",when:"October 2026",ir:1,ref:"1.1",
   good:["Confirm session themes from the launch event and consultations","Engage learning partners to co-develop session content"],
   bad:["Map each university's graduate tracking system against good practice","Draft network SOPs with the Agri-Food Cluster Lead Organization","Select university staff for Study Tour 2 to the United States"],
@@ -229,7 +225,7 @@ const MS=[
  {t:"PIF partnerships deliver verified private co-investment",when:"Through September 2027",ir:2,ref:"2.3",
   good:["Complete due diligence and formalize the awards","Orient awardees on compliance, cost-share and reporting","Verify cost-share against approved commitments with MEL"],
   bad:["Run cluster brokerage sessions to match companies with labs","Draft financing models for each cluster's sustainability","Report partnership stories to DOS in the quarterly report"],
-  ind:{q:"Which impact indicator does verified cost-share feed?",o:["A.P.5 Private investment leveraged","2.3.2 New investment at universities","2.1.1 Companies engaged","A.P.4 Innovations taken up"],a:0,note:"A.P.5 counts private money actually leveraged, so cost-share must be verified before it is reported."}},
+  ind:{q:"Which impact indicator does verified cost-share feed?",o:["A.P.5 Private investment leveraged","1.3.2 Learners reached","2.1.1 Companies engaged","A.P.4 Innovations taken up"],a:0,note:"A.P.5 counts private money actually leveraged, so cost-share must be verified before it is reported."}},
  {t:"Each cluster has a documented sustainability pathway",when:"September 2027",ir:2,ref:"2.2",
   good:["Review the cluster's value proposition with the CLO and members","Draft resource requirements and financing models","Validate responsibilities and next-year priorities"],
   bad:["Verify member cost-share against approved commitments","Run a PIF solicitation open to cluster member companies","Launch the sector digital hub and upload cluster resources"],
@@ -237,21 +233,20 @@ const MS=[
  {t:"Students move into work through micro-internships",when:"Pilot from Q1, playbook by Q4",ir:1,ref:"1.3.A.1",
   good:["Design the micro-internship model with Virginia Tech","Match students with private-sector employers","Follow up graduates through the strengthened graduate tracking systems"],
   bad:["Match students with mentors through the BPWA mentorship program","Hold a PolicyLab session on recognizing micro-credentials","Deliver the Employment Readiness Course to final-year students"],
-  ind:{q:"Which impact indicator proves this worked?",o:["A.P.2 People employed","1.3.2 Learners reached","A.P.1 Employability pathways","2.1.1 Companies engaged"],a:0,note:"A.P.2 counts people in jobs (target 1,121 by end of project). Learners reached (1.3.2) only counts people trained."}},
+  ind:{q:"Which impact indicator proves this worked?",o:["A.P.2 People employed","1.3.2 Learners reached","1.3.3 Faculty and staff trained","2.1.1 Companies engaged"],a:0,note:"A.P.2 counts people in jobs (target 1,121 by end of project). Learners reached (1.3.2) only counts people trained."}},
  {t:"Micro-Credentials and Recognition Pathways package in use with AQAC",when:"September 2027",ir:2,ref:"2.5",
   good:["Hold regular PolicyLab meetings with AQAC","Clarify implementation roles and sequencing for universities","Orient universities and support early implementation"],
-  bad:["Draft AI Policy Instructions and Steering Committee ToRs","Design micro-credential courses with the Agri-Food cluster","Share the framework with HCST for the research fund update"],
+  bad:["Draft AI Policy Instructions and Steering Committee ToRs","Prepare Study Tour 2 for YU and GJU staff in May 2027","Run a cluster brokerage session with Medical Manufacturing firms"],
   ind:{q:"Which indicator counts this?",o:["2.5.1 Education system strengthened through policy reform","1.2.1 Universities receiving capacity support","1.3.2 Learners reached through new programs","2.4.1 Collaborations sustained"],a:0,note:"2.5.1 stands at 1 of 2: the AI Literacy policy was approved in November 2026, and this package would be the second."}}
 ];
 
 /* Level 4: timeline */
 const TL=[
  {t:"Jordanian Universities Network annual action plan",w:"Oct 2026",o:1},
- {t:"PIAPs ready for TTU and AABU",w:"Dec 2026",o:2},
- {t:"YU faculty prepared to teach the new Research Methodology course",w:"Jan 2027",o:3},
- {t:"Study Tour 2 for YU and GJU",w:"May 2027",o:4},
- {t:"UJ Smart Agriculture Lab operational",w:"By Jun 2027",o:5},
- {t:"Year 5 work plan submitted to DOS",w:"Sep 2027",o:6}
+ {t:"YU faculty prepared to teach the new Research Methodology course",w:"Jan 2027",o:2},
+ {t:"Study Tour 2 for YU and GJU",w:"May 2027",o:3},
+ {t:"UJ Smart Agriculture Lab operational",w:"By Jun 2027",o:4},
+ {t:"Year 5 work plan submitted to DOS",w:"Sep 2027",o:5}
 ];
 
 const MAX=[QUIZ.length*100,MATCH.length*100,MS.length*300,TL.length*100];
@@ -419,7 +414,7 @@ function levelDone(){
   if(k===3) return results();
   const L=LEVELS[k+1];
   board(`<span class="eyebrow">Level ${k+1} complete</span><div class="q">${p>=90?"Excellent!":p>=60?"Nice work!":"Good start!"} You scored ${st.ls[k]} of ${MAX[k]}.</div>
-    <p class="lead">Next up: <b>${L.t}</b>. ${["","Match each real Year 4 activity to the key message sticker it tells.","Pick the annual plan activities that deliver each milestone, then name the indicator it moves.","Put six Year 4 milestones in the order the plan schedules them."][k+1]}</p>
+    <p class="lead">Next up: <b>${L.t}</b>. ${["","Match each real Year 4 activity to the key message sticker it tells.","Pick the annual plan activities that deliver each milestone, then name the indicator it moves.","Put five Year 4 milestones in the order the plan schedules them."][k+1]}</p>
     <div class="row"><button class="btn" id="nx">Start level ${k+2}</button></div>`);
   $("nx").onclick=()=>startLevel(k+1);
 }
