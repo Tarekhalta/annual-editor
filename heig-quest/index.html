@@ -188,56 +188,56 @@ const LEVELS=[
  {t:"Milestone Builder",s:"What gets us there?",i:7,c:"#FFC23C"},
  {t:"Year 4 Timeline",s:"Put it in order",i:8,c:"#4C8DFF"}];
 
-/* Level 1: basics. Every option is a real HEIG term or a close variant, written to similar length, so the longest answer is no longer the giveaway. */
+/* Level 1: basics. Sources: Y4 AWP, MEL Plan matrix, Y4 Comms Strategy, team-confirmed figures (Nov–Dec 2026). */
 const QUIZ=[
  {q:"Which three sectors does HEIG focus on?",o:["Agri-Food Security, Medical Manufacturing, Digital Growth and Security","Agri-Food Security, Renewable Energy, Digital Growth and Security","Water Security, Medical Manufacturing, Digital Growth and Security","Agri-Food Security, Medical Manufacturing, Tourism and Creative Industries"],a:0,w:"These three sectors sit at the center of Jordan's Economic Modernization Vision."},
  {q:"What is IR1 about?",o:["Improved performance of core functions by higher education institutions","Increased collaboration between universities, industry, youth and government","A stronger policy environment for higher education reform in Jordan","More private investment flowing into university research and labs"],a:0,w:"IR1 is 'Improved performance of core functions by HEIs'. Collaboration, investment and policy all sit under IR2."},
- {q:"Who runs each cluster locally so it lasts beyond HEIG?",o:["A Cluster Lead Organization from that sector, such as GreenTech","Virginia Tech, as HEIG's U.S. university partner on the activity","AQAC, as the national accreditation and quality regulator","The industry liaison office at each partner university"],a:0,w:"Cluster Lead Organizations take over convening, so the clusters keep going after HEIG."},
- {q:"What is the PIF?",o:["Grants for university and company partnerships, with companies co-investing","Grants for faculty research projects, with universities matching the funds","Seed funding for graduate startups incubated on university campuses","A fund that pays employers to host interns from partner universities"],a:0,w:"The Partnership Incubator Fund backs university and industry partnerships where the company puts in its own cost share."},
- {q:"Which of these is one of the top-level impact (A.P.) indicators DOS judges HEIG on?",o:["People employed through university and private-sector support","Faculty and staff trained in new teaching and research methods","Companies engaged with partner universities through the clusters","Peer-to-peer networks set up between Jordanian universities"],a:0,w:"A.P.2, people employed, targets 1,121 by the end of the project. The others are lower-level indicators (1.3.3, 2.1.1 and 1.1.1)."},
+ {q:"Who runs each cluster locally so it lasts beyond HEIG?",o:["A Cluster Lead Organization from that sector, such as GreenTech","Virginia Tech, HEIG's U.S. university consortium partner","AQAC, the national accreditation and quality regulator","A Program Steering Committee chaired by HEIG"],a:0,w:"In Year 4, Cluster Lead Organizations take over cluster convening. GreenTech leads the Agri-Food cluster. (No standalone Program Steering Committee is planned for Year 4.)"},
+ {q:"Which HEIG mechanism funds university–industry partnerships where the company co-invests?",o:["The Partnership Incubator Fund (PIF)","The HEI Peer Network","The PolicyLab","The Catalytic Collaboration Clusters (C3s)"],a:0,w:"The PIF funds university–industry partnerships backed by private-sector cost-share. The clusters find partnership ideas; the PIF funds them."},
+ {q:"Which of these is one of the top-level impact (A.P.) indicators DOS judges HEIG on?",o:["People employed through university and private-sector support","Faculty and staff taking part in capacity-building programs","Private-sector enterprises engaged with the USG","Peer-to-peer networks made between universities"],a:0,w:"A.P.2, people employed, targets 1,121 by the end of the project. The others are lower-level indicators (1.3.3, 2.1.1 and 1.1.1)."},
  {q:"What is the end-of-project target for A.P.2, people employed?",o:["1,121","1,211","912","1,500"],a:0,w:"A.P.2 targets 1,121 people employed through university and private-sector support."},
  {q:"How many university–industry partnerships has the PIF built so far?",o:["15","12","9","21"],a:0,w:"15 PIF partnerships across 9 universities, backed by about $1.6 million in planned private cost-share. (9 is the number of universities, not partnerships.)"},
  {q:"Which body owns the national policy instruments the PolicyLab is building on micro-credentials and AI?",o:["AQAC, the Accreditation and Quality Assurance Commission","HCST, the Higher Council for Science and Technology","MoHESR, the Ministry of Higher Education and Scientific Research","MoDEE, the Ministry of Digital Economy and Entrepreneurship"],a:0,w:"HEIG works with all four, but AQAC owns the micro-credentials and responsible-AI instruments. The PolicyLab is a technical and convening partner."},
- {q:"In November 2026, AQAC approved Jordan's first national AI policy for higher education. Which one?",o:["The AI Literacy policy","The Micro-Credentials and RPL framework","The National Digital Skills strategy","The University AI Readiness roadmap"],a:0,w:"The AI Literacy policy now covers all Jordanian universities. It is 1 of the 2 policy reforms HEIG counts under indicator 2.5.1. The Micro-Credentials and RPL framework is the second and is still in progress."},
+ {q:"In November 2026, AQAC approved Jordan's first national AI policy for higher education. Which one?",o:["The AI Literacy policy","The Micro-Credentials and RPL framework","GJU's AI Transformation Roadmap","The Research Management Reform Plans"],a:0,w:"The AI Literacy policy covers all Jordanian universities. GJU's roadmap and the Research Management Reform Plans are university-level, not national. It is 1 of the 2 policy reforms HEIG counts under indicator 2.5.1. The Micro-Credentials and RPL framework is the second and is still in progress."},
  {q:"How many learners has HEIG reached so far under indicator 1.3.2?",o:["933","936","3,700","771"],a:0,w:"933 learners reached, as confirmed by the team in November 2026. 3,700 is the end-of-project target."},
  {q:"How many universities took part in the Jordanian Universities Network launch in September 2026?",o:["24","6","39","4"],a:0,w:"24 universities and 60+ participants joined the launch. 39 is the number of universities in Jordan; 6 is the number HEIG supports directly."}
 ];
 
 /* Level 2: message match */
 const MATCH=[
- {m:1,a:"A briefing shows how each partner university serves Agri-Food, Medical Manufacturing and Digital Growth and Security.",w:"Framing the work around the three sectors is Message 1."},
- {m:2,a:"Students complete short real projects for employers through micro-internships, some with U.S. companies.",w:"Practical experience that leads to jobs is Message 2."},
- {m:3,a:"A PIF partnership with a seed company improves smart seed storage and monitoring technology at JUST.",w:"Research that answers a real market need is Message 3."},
+ {m:1,a:"UJ and JUST work in Agri-Food Security, and YU and GJU in Medical Manufacturing.",w:"Framing the work around the three sectors is Message 1."},
+ {m:2,a:"UJ, JUST and YU pilot micro-internships: short real assignments with private-sector employers and, where feasible, virtual projects with U.S. companies.",w:"Practical experience that leads to jobs is Message 2."},
+ {m:3,a:"The OULA for Seeds Production and JUST PIF partnership improves smart seed storage and monitoring technology.",w:"Research that answers a real market need is Message 3."},
  {m:4,a:"Each cluster drafts a sustainability pathway so it keeps running after HEIG ends.",w:"Clusters that outlast HEIG is Message 4."},
- {m:5,a:"Companies commit cost-share to new PIF partnerships, with about $1.6 million planned.",w:"Private money invested alongside universities is Message 5."},
- {m:6,a:"GJU completes an AI Readiness Assessment and an AI Transformation Roadmap.",w:"A stronger university, ready for responsible AI, is Message 6."},
+ {m:5,a:"15 PIF partnerships are backed by about $1.6 million in planned private-sector cost-share.",w:"Private money invested alongside universities is Message 5."},
+ {m:6,a:"GJU carries out an AI Readiness Assessment that informs an AI Transformation Roadmap.",w:"A stronger university, ready for responsible AI, is Message 6."},
  {m:7,a:"AQAC approves the AI Literacy policy, Jordan's first national AI policy covering every university.",w:"National policy that makes change last is Message 7. The PolicyLab supported it; AQAC owns it."},
- {m:8,a:"Five Jordanian Universities Network sessions share what works on graduate employability.",w:"Good practice spreading across universities is Message 8."},
- {m:9,a:"YU and GJU staff join Study Tour 2 to U.S. universities and companies in May 2027.",w:"American expertise and institutional models is Message 9."}
+ {m:8,a:"The Jordanian Universities Network runs five peer activities on themes such as graduate employability.",w:"Good practice spreading across universities is Message 8."},
+ {m:9,a:"YU and GJU representatives join Study Tour 2 to the United States in May 2027.",w:"American expertise and institutional models is Message 9."}
 ];
 
-/* Level 3: milestone builder (from AWP milestones and Gantt). Wrong picks are real Year 4 activities from other milestones, written to the same length and style. */
+/* Level 3: milestone builder. Milestones, right and wrong activities all use Y4 AWP Gantt wording; wrong picks belong to other milestones. */
 const MS=[
- {t:"Jordanian Universities Network annual action plan ready",when:"October 2026",ir:1,ref:"1.1",
-  good:["Confirm session themes from the launch event and consultations","Engage learning partners to co-develop session content"],
-  bad:["Map each university's graduate tracking system against good practice","Draft network SOPs with the Agri-Food Cluster Lead Organization","Select university staff for Study Tour 2 to the United States"],
-  ind:{q:"Which indicator does the network count toward?",o:["1.1.1 Peer-to-peer networks made","2.2.1 Actors contributing to clusters","1.2.1 Universities receiving support","2.5.1 Policy reforms"],a:0}},
- {t:"PIF partnerships deliver verified private co-investment",when:"Through September 2027",ir:2,ref:"2.3",
-  good:["Complete due diligence and formalize the awards","Orient awardees on compliance, cost-share and reporting","Verify cost-share against approved commitments with MEL"],
-  bad:["Run cluster brokerage sessions to match companies with labs","Draft financing models for each cluster's sustainability","Report partnership stories to DOS in the quarterly report"],
-  ind:{q:"Which impact indicator does verified cost-share feed?",o:["A.P.5 Private investment leveraged","1.3.2 Learners reached","2.1.1 Companies engaged","A.P.4 Innovations taken up"],a:0,note:"A.P.5 counts private money actually leveraged, so cost-share must be verified before it is reported."}},
- {t:"Each cluster has a documented sustainability pathway",when:"September 2027",ir:2,ref:"2.2",
-  good:["Review the cluster's value proposition with the CLO and members","Draft resource requirements and financing models","Validate responsibilities and next-year priorities"],
-  bad:["Verify member cost-share against approved commitments","Run a PIF solicitation open to cluster member companies","Launch the sector digital hub and upload cluster resources"],
-  ind:{q:"Which indicator shows clusters and partnerships actually last?",o:["2.4.1 Collaborations sustained after one academic year","2.2.1 Actors contributing to clusters","2.1.1 Companies engaged with universities","A.P.5 Private investment leveraged"],a:0}},
- {t:"Students move into work through micro-internships",when:"Pilot from Q1, playbook by Q4",ir:1,ref:"1.3.A.1",
-  good:["Design the micro-internship model with Virginia Tech","Match students with private-sector employers","Follow up graduates through the strengthened graduate tracking systems"],
-  bad:["Match students with mentors through the BPWA mentorship program","Hold a PolicyLab session on recognizing micro-credentials","Deliver the Employment Readiness Course to final-year students"],
-  ind:{q:"Which impact indicator proves this worked?",o:["A.P.2 People employed","1.3.2 Learners reached","1.3.3 Faculty and staff trained","2.1.1 Companies engaged"],a:0,note:"A.P.2 counts people in jobs (target 1,121 by end of project). Learners reached (1.3.2) only counts people trained."}},
- {t:"Micro-Credentials and Recognition Pathways package in use with AQAC",when:"September 2027",ir:2,ref:"2.5",
-  good:["Hold regular PolicyLab meetings with AQAC","Clarify implementation roles and sequencing for universities","Orient universities and support early implementation"],
-  bad:["Draft AI Policy Instructions and Steering Committee ToRs","Prepare Study Tour 2 for YU and GJU staff in May 2027","Run a cluster brokerage session with Medical Manufacturing firms"],
-  ind:{q:"Which indicator counts this?",o:["2.5.1 Education system strengthened through policy reform","1.2.1 Universities receiving capacity support","1.3.2 Learners reached through new programs","2.4.1 Collaborations sustained"],a:0,note:"2.5.1 stands at 1 of 2: the AI Literacy policy was approved in November 2026, and this package would be the second."}}
+ {t:"Peer Network action plan and five network activities",when:"Plan Oct 2026, activities through Sep 2027",ir:1,ref:"1.1",
+  good:["Confirm session themes against the priorities from the consultations and launch event","Engage learning partners and co-develop session content"],
+  bad:["Assess existing graduate data systems and processes","Refresh Agri-Food cluster priorities quarterly with the CLO","Select participating representatives for Study Tour 2"],
+  ind:{q:"Which indicator counts peer-to-peer networks?",o:["1.1.1 Peer-to-peer networks made","2.2.1 Actors contributing to C3 partnerships","1.2.1 HEIs receiving capacity support","2.5.1 Policy reforms"],a:0}},
+ {t:"PIF partnerships awarded, mobilized and monitored",when:"Through September 2027",ir:2,ref:"2.3",
+  good:["Complete due diligence and formalize the awards","Orient awardees on compliance, cost-share and reporting","Verify cost-share against approved PIF commitments with MEL"],
+  bad:["Facilitate 5–7 cluster and brokerage sessions","Review financing models for cluster sustainability","Launch and onboard cluster stakeholders to the digital hubs"],
+  ind:{q:"Which indicator tracks private investment leveraged?",o:["A.P.5 Private investment leveraged","1.3.2 Learners reached","2.1.1 Private-sector enterprises engaged","A.P.4 Innovations with uptake"],a:0,note:"A.P.5 has an end-of-project target of $519,398. The plan has MEL verify cost-share against approved PIF commitments."}},
+ {t:"Each cluster has a documented sustainability pathway",when:"By September 2027",ir:2,ref:"2.2",
+  good:["Review the cluster value proposition and sustainability options with the CLO and members","Draft institutional feasibility and resource requirements","Validate responsibilities, coordination mechanisms and next-year priorities"],
+  bad:["Verify PIF cost-share against approved commitments","Issue the APS and run outreach to HEIs and firms","Select faculty for the Babson Entrepreneurial Leadership Certificate"],
+  ind:{q:"Which indicator counts collaborations that last beyond one academic year?",o:["2.4.1 Collaborations sustained after one academic year","2.2.1 Actors contributing to C3 partnerships","2.1.1 Private-sector enterprises engaged","2.3.1 Partnerships with HEIs"],a:0,note:"2.4.1 has an end-of-project target of 10 sustained collaborations."}},
+ {t:"Work-based learning implemented and adopted by UJ, JUST and YU",when:"Pilot from end of Q1, playbook by Q4",ir:1,ref:"1.3.A.1",
+  good:["Design the work-based learning model, including micro-internships, with Virginia Tech","Implement the internship pilot by matching students with private-sector employers","Document lessons and develop a WBL Playbook for Career Development Centers"],
+  bad:["Match mentors and students in the Student Mentorship Program","Convene regular PolicyLab meetings with AQAC","Develop the YU Research Methodology course"],
+  ind:{q:"Which indicator counts people employed through HEI and private-sector support?",o:["A.P.2 Persons employed","1.3.2 Learners reached","1.3.3 Faculty and staff in capacity building","2.1.1 Private-sector enterprises engaged"],a:0,note:"A.P.2 has an end-of-project target of 1,121. 1.3.2 counts learners reached, not jobs."}},
+ {t:"Micro-Credentials and Recognition Pathways package operational with AQAC",when:"September 2027",ir:2,ref:"2.5",
+  good:["Convene regular PolicyLab meetings with AQAC","Identify implementation requirements, roles and sequencing for HEIs","Disseminate the guidelines, orient HEIs and support early implementation"],
+  bad:["Co-design the AI-to-Employment Policy Sandbox","Prepare Study Tour 2 for YU and GJU","Facilitate a Medical Manufacturing brokerage session"],
+  ind:{q:"Which indicator counts this?",o:["2.5.1 Education system strengthened through policy reform","1.2.1 HEIs receiving capacity support","1.3.2 Learners reached","2.4.1 Collaborations sustained"],a:0,note:"2.5.1 has a target of 2 reforms and stands at 1 of 2: AQAC approved the AI Literacy policy in November 2026."}}
 ];
 
 /* Level 4: timeline */
